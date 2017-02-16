@@ -1,1 +1,1 @@
-![Logo](https://www.odisee.be/sites/all/themes/odisee/images/logo.jpg))
+![Logo](https://www.odisee.be/sites/all/themes/odisee/images/logo.jpg)
