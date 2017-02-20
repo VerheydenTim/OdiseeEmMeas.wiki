@@ -6,8 +6,7 @@ De relatieve vochtigheid en temperatuursensor is een component met 3 aansluiting
 
 Doordat de sensor 2 grootheden meet maar slechts 1 output pin heeft worden de meetsignalen niet rechtstreeks doorgegeven naar de uitgang. De uitgang geeft de meetwaarden vrij onder de vorm van een pulssignaal. 
 
-`
-void start_test () {
+`void start_test () {
   //Eerste puls laag
   digitalWrite (DigitalInput, LOW); // Geef de bus een laag signaal om data overdracht te starten
   delay (30); // Tijd wachten om de sensor de tijd te geven om te reageren
@@ -41,5 +40,4 @@ byte read_data () {
      }
   }
 return data;
-}
-`
+}`
