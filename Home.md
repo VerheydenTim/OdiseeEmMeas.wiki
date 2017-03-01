@@ -1,6 +1,6 @@
 Welcome to the OdiseeEmMeas wiki!
 
-Het doel van dit project is het bouwen van een meettoestel dat meetdata via het web kan weergeven en lokaal op een SD kaart wegschrijft. Een voorbeeld van de weergave vind je hier: [DataBoard](https://freeboard.io/board/sqRu1F)
+Het doel van dit project is het bouwen van een meettoestel dat meetdata via het web kan weergeven en lokaal op een SD kaart wegschrijven. Een voorbeeld van de weergave vind je hier: [DataBoard](https://freeboard.io/board/sqRu1F)
 
 In deze handleiding wordt de opbouw van het meettoestel uitgelegd van componenten niveau tot software opbouw. Door rechts in de menu's te klikken vind je de verschillende onderdelen van het project.  
 
