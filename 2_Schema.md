@@ -1,4 +1,5 @@
-Het meetinstrument is opgebouwd uit 3 pcb's. 
+Het meetinstrument is opgebouwd uit 3 printplaten. De basis is een arduino bord. Boven op dit bord plaats je een wifi shield of ethernet shield. Hiermee kun je data over ethernet versturen of data loggen op een sd kaart.
+
 * Onderaan een arduino bord
 * In het midden een wifi of ethernet shield
 * Bovenaan een prototyping board
