@@ -1,0 +1,17 @@
+IOT ( internet of things) is een verzamelnaam voor apparaten die op zelfstandige basis connectie maken met internet en automatisch data uitwisselen. Uiteraard is het ook voor ons project leuk als de gemeten data kan opgevolgd worden via een website.   
+De situatie is vaak dat het meetinstrument binnen een beschermd netwerk staat. Dit maakt het onmogelijk om de data te bekijken voor gebruikers buiten het netwerk. Dit wordt opgelost door op geregelde tijdstippen data weg te schrijven naar een openbare server (pushen van data). De server is wel beschikbaar voor alle gebruikers.  
+
+Om niet gebonden te zijn aan eigen servers/netwerken maken we hiervoor gebruikt van open diensten.  
+
+http://dweet.io/ is een online dienst die het mogelijk maakt de data openbaar beschikbaar te stellen.
+Het volstaat om `https://dweet.io/dweet/for/my-thing-name?hello=world` in een browser te plakken en op enter te duwen.  
+my-thing-name is in dit geval de naam van het apparaat, hello is de naam van de variabele en world is de data.  
+  
+Plak je als test volgende regel in je browser `https://dweet.io/dweet/for/TestApp?data=20`  
+Dan krijg je onderstaand als resultaat:  
+`{"this":"succeeded","by":"dweeting","the":"dweet","with":{"thing":"TestApp","created":"2017-03-06T14:32:18.390Z","content":{"data":20},"transaction":"2c74b302-045c-4ee1-8f7c-3da789161bab"}}`  
+
+De data is dan beschikbaar.  
+  
+Uiteraard is het ook leuk als de data op een aangename manier zichtbaar is. Dit wordt uitgevoerd door https://freeboard.io/
+Op deze website maak je een login aan. Je creëert een nieuw dashboard en vervolgens krijg je de mogelijkheid de data van dweet.io zichtbaar te maken als tekst, grafiek of wijzerplaat. 
