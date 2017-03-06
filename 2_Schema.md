@@ -1,4 +1,4 @@
-Het meetinstrument is opgebouwd uit 3 printplaten. De basis is een arduino bord. Boven op dit bord plaats je een wifi shield of ethernet shield. Hiermee stuur je data over ethernet of log je data op een sd kaart. Tot slot plaatsen wordt als laatste een prototype bord geplaatst. Dit geeft de mogelijkheid snel sensoren met de microcontroller te verbinden.
+Het meetinstrument is opgebouwd uit 3 printplaten. De basis is een arduino bord. Boven op dit bord plaats je een wifi shield of ethernet shield. Hiermee stuur je data over ethernet of log je data op een sd kaart. Als bovenste laag wordt een prototype bord geplaatst. Dit geeft de mogelijkheid snel sensoren met de microcontroller te verbinden.
 
 De bordjes kunnen met behulp van de steekpinnen op elkaar geplaatst worden. Let op dat alle pinnen mooi doorverbinden en niet omgeplooid zijn.  
 ![TweeBorden](https://hubkaho-my.sharepoint.com/personal/tim_verheyden_odisee_be/_layouts/15/guestaccess.aspx?docid=11dd4c1477632455a8cf9df6c9c9504a1&authkey=Adg9gS9MZkYTNlPLa2qgeR8)
