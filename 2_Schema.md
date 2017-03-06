@@ -8,7 +8,7 @@ De bordjes kunnen met behulp van de steekpinnen op elkaar geplaatst worden. Let 
 ![ArduinoUnoComment](https://lh4.googleusercontent.com/JNEcSybaNn1A5Tza6X__pMklzEiNj4kYZuIjjYz26SwFbiRMXwH-eFsHL3ssnv6dWlMvs8HSLKfZFJI=w1904-h915-rw)
 
 * In het midden een wifi of ethernet shield  
-![Ethernet shield](https://lh5.googleusercontent.com/2n4op1_Ab0kq-5bF_YeKGS2al7gyShkhso8i48BkSbdkzI9aCPZTtGWyp6L3pdXg2BLbVEfUVfyrPmU=w1904-h915-rw)
+![Ethernet shield](https://hubkaho-my.sharepoint.com/personal/tim_verheyden_odisee_be/_layouts/15/guestaccess.aspx?docid=1b42d16031bc04382a9c6f3903ddc14c6&authkey=AR57A1hMPjDxGwu06y9qadI)
 
 * Bovenaan een prototyping board
 ![Prototype](https://lh6.googleusercontent.com/8_EK5zJBPlP3taY1oqgwaDK724umQSCy4xUBGRNjXWPBtmDOc_7wqHCsfBEwt8nwLKYpneV0lgHQVuI=w1904-h915)
