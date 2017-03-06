@@ -16,4 +16,4 @@ De bordjes kunnen met behulp van de steekpinnen op elkaar geplaatst worden. Let 
 Op onderstaande afbeelding zijn de printborden naast elkaar weergegeven. Met het prototype bord heb je de keuze of je soldeert of met behulp van een breadbord werkt. Bouw de eerste versie van je meetinstrument op het breadbord. Nadien kun je alles solderen.
 
 Schema relatieve vochtigheidsensor:
-![Schema](https://lh3.googleusercontent.com/dQuTrPhKT93-_h0tlnMGHLvh1rQO2aX3zLBVYIFEpoCwGCwiDb0GbKuKVmXg68PjcOXe_21zGompcQM=w1901-h915-rw)
+![Schema](https://hubkaho-my.sharepoint.com/personal/tim_verheyden_odisee_be/_layouts/15/guestaccess.aspx?docid=1483918e5527f4f8e8893fa548053dc63&authkey=AfNfcFQYYe3uC_S605czlUI)
