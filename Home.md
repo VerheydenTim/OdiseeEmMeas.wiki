@@ -11,4 +11,4 @@ In het menu 1_... vind je alle info over de basiscomponenten en software die nod
   
 In het menu 2_... vind je de opbouw van het project en enkele voorbeelden.  
 => Opbouw van de schakeling [[Schema|2_Schema]]  
- 
+=> Resultaten [[Resultaten|2_Resultaat]]   
