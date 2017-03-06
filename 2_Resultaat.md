@@ -4,6 +4,6 @@ Bij de code staan 2 macro's die helpen bij het aanmaken van een grafiek. Het bes
 
 Resultaat 10 dagen meting sample tijd 10s  
 
-![ExcelData](https://lh5.googleusercontent.com/2FfVfwuBB1IuWD18pax8U-LlfpIy64ivhaXxfp9g7PlnPxc7OvTEwxA4Ec4g0MBFdfzg4-S7NaD0jW4=w1920-h948-rw)
+![ExcelData](https://hubkaho-my.sharepoint.com/personal/tim_verheyden_odisee_be/_layouts/15/guestaccess.aspx?docid=1b2db679f7c254750bbb8f4fbf0a17901&authkey=AbLDvPJrHn09FGGLQGydCqU)
 
 
