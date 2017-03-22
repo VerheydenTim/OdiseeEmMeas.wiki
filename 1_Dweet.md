@@ -1,5 +1,6 @@
-IOT ( internet of things) is een verzamelnaam voor apparaten die op zelfstandige basis connectie maken met internet en automatisch data uitwisselen. Uiteraard is het ook voor ons project leuk als de gemeten data kan opgevolgd worden via een website.   
-De situatie is vaak dat het meetinstrument binnen een beschermd netwerk staat. Dit maakt het onmogelijk om de data te bekijken voor gebruikers buiten het netwerk. Dit wordt opgelost door op geregelde tijdstippen data weg te schrijven naar een openbare server (pushen van data). De server is wel beschikbaar voor alle gebruikers.  
+IOT ( internet of things) is een verzamelnaam voor apparaten die op zelfstandige basis connectie maken met internet en automatisch data uitwisselen. Uiteraard is het ook voor ons project leuk als de gemeten data beschikbaar is via internet.  
+Het meetinstrument wordt vaak binnen een beschermd netwerk opgesteld. Dit maakt het onmogelijk om rechtstreeks de data te bekijken voor gebruikers buiten het netwerk. Het zou niet veilig zijn mochten alle toestellen binnen een privé netwerk beschikbaar zijn voor het volledige internet. Hiervoor wordt een netwerk beveiligd door poorten af te sluiten.  
+Dit wordt opgelost door op geregelde tijdstippen data weg te schrijven naar een openbare server (pushen van data). De server is wel beschikbaar voor alle gebruikers.  
 
 Om niet gebonden te zijn aan eigen servers/netwerken maken we hiervoor gebruikt van open diensten.  
 
