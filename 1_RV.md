@@ -1,10 +1,12 @@
-De relatieve vochtigheid en temperatuursensor is een component met 3 aansluitingen.
+De relatieve vochtigheid en temperatuursensor is een component met 3 aansluitingen. (DHT11) [datasheet](http://www.micropik.com/PDF/dht11.pdf)
 
 * 5V voeding
 * Output
 * Gnd
 
-Doordat de sensor 2 grootheden meet maar slechts 1 output pin heeft worden de meetsignalen niet rechtstreeks doorgegeven naar de uitgang. De uitgang geeft de meetwaarden vrij onder de vorm van een pulssignaal. 
+Doordat de sensor 2 grootheden meet maar slechts 1 output pin heeft worden de meetsignalen niet rechtstreeks doorgegeven naar de uitgang. De uitgang geeft de meetwaarden vrij onder de vorm van een pulssignaal. De info hiervan vind je terug in de datasheet. 
+
+Onderaan deze pagina staat de code voor het uitlezen van het pulssignaal van de sensor. Het concept van arduino is gebouwd op het gebruik van bibliotheken. Onderstaande code kan dus ook onder de vorm van een bibliotheek toegevoegd worden aan het project. Bekijk de pagina bibliotheken om te zien welke bibliotheken gebruikt zijn.
 
 `void start_test () {`  
   `//Eerste puls laag`  
